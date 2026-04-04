@@ -42,24 +42,24 @@ const Footer: React.FC = () => {
                     <ul className='mt-4 space-y-4 text-gray-400 text-sm'>
                         <li className='flex items-center gap-2'>
                         
-                            infor@techyessolutions.com
+                            info@innosyntaxsolution.com
                         </li>
                         <li className='flex items-center gap-2'>
 
-                            858-227-4878
+                            9110792505 
                         </li>
                         <li className='flex items-start gap-2'>
 
                             <div>
                                 Office Hours <br />
-                                Monday-Friday 9 AM-5 PM PST
+                                Monday-Friday 9 AM-7 PM IST
                             </div>
                         </li>
                     </ul>
                 </div>      
             </div>
             <div className='copyright border-t border-gray-500 mt-10 pt-6 text-center text-gray-400 text-sm'>
-                      @ 2022 Tech Yes! Solution.All Rights Reserved  
+                      @ 2022 Innosyntax Solution.All Rights Reserved  
             </div> 
         </footer>
     )
