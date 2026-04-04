@@ -1,64 +1,156 @@
 @import "tailwindcss";
 
-
-body{
-    background-color: hwb(277 4% 82%) !important;
+html {
+  overflow-x: clip;
+  max-width: 100%;
+  -webkit-text-size-adjust: 100%;
 }
 
+body {
+  margin: 0;
+  overflow-x: clip;
+  max-width: 100%;
+  background-color: hwb(277 4% 82%) !important;
+}
+
+#root {
+  overflow-x: clip;
+  width: 100%;
+  max-width: 100%;
+}
+
+img,
+video {
+  max-width: 100%;
+}
+
+/* Hero: full viewport on mobile (dynamic viewport), flex column for header + content */
 .hero-section {
-    height: 100vh;
-    background-image: url('/Background 1.jpg'); 
-    background-size: cover; 
-    background-position: center;
-    background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  box-sizing: border-box;
+  background-image: url('/Background 1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
+/* Content sections: natural height on phone/tablet; full viewport from lg up */
 .about-section {
-    height: 100vh;
-    background-image: url('/Property 1=f2.png');  
-    background-size: cover; 
-    background-position: center;
-    background-repeat: no-repeat;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  box-sizing: border-box;
+  min-height: auto;
+  background-image: url('/Property 1=f2.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
 
+@media (min-width: 1024px) {
+  .about-section {
+    min-height: 100vh;
+  }
 }
-.service-section{
-    height:120vh;
-    background-image: url('/Property 1=F3.png');
-    background-size:cover;
-    background-position:center;
-    background-repeat:no-repeat;
+
+.service-section {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  box-sizing: border-box;
+  min-height: auto;
+  background-image: url('/Property 1=F3.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
+
+@media (min-width: 1024px) {
+  .service-section {
+    min-height: 120vh;
+  }
+}
+
 .testimonial-section {
-    height: 100vh;
-    background-image: url('/Property 1=F3.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-color:  hwb(0 0% 100%);
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  box-sizing: border-box;
+  min-height: auto;
+  background-image: url('/Property 1=F3.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: hwb(0 0% 100%);
 }
+
+@media (min-width: 1024px) {
+  .testimonial-section {
+    min-height: 100vh;
+  }
+}
+
 .clients-section {
-    height: 100vh;
-    background-image: url('/Background 1.jpg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-color:  hwb(0 0% 100%);
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  box-sizing: border-box;
+  min-height: auto;
+  background-image: url('/Background 1.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: hwb(0 0% 100%);
+}
+
+@media (min-width: 1024px) {
+  .clients-section {
+    min-height: 100vh;
+  }
 }
 
 .contactus-section {
-    height:100vh;
-    background-image: url('/Property 1=f2.png');
-    background-size:cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-color:  hwb(0 0% 100%);
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  box-sizing: border-box;
+  min-height: auto;
+  background-image: url('/Property 1=f2.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: hwb(0 0% 100%);
+}
+
+@media (min-width: 1024px) {
+  .contactus-section {
+    min-height: 100vh;
+  }
 }
 
 .footer-section {
-    height:60vh;
-    background-image: url('/Background 1.jpg');
-    background-color:hwb(0 0% 100% / 0.979);
-    background-size:cover; 
-    background-position:center;
-    background-repeat:no-repeat;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+  box-sizing: border-box;
+  min-height: auto;
+  padding-block: 2rem;
+  background-image: url('/Background 1.jpg');
+  background-color: hwb(0 0% 100% / 0.979);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media (min-width: 1024px) {
+  .footer-section {
+    min-height: 60vh;
+    padding-block: 0;
+  }
 }

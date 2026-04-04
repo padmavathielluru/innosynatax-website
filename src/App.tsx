@@ -11,7 +11,7 @@ import "./index.css";
 
 const App = () => {
     return (
-        <div>
+        <div className="min-w-0 w-full max-w-full overflow-x-clip">
         <div className="hero-section">
             <Header />
             <Hero />

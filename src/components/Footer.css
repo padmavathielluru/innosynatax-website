@@ -1,16 +1,15 @@
-@media (max-width:768px){
-    .footer-container{
-        grid-template-columns:1fr;
-        text-align: center;
-        gap:2rem;
+@media (max-width: 767px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 2rem;
+  }
 
-    }
+  .company-header {
+    justify-content: center;
+  }
 
-    .company-header{
-        justify-content:center ;
-    }
-
-    .social-icons{
-        justify-content:center;
-    }
+  .social-icons {
+    justify-content: center;
+  }
 }

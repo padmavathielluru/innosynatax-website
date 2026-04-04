@@ -21,9 +21,13 @@
         height:4rem;
     }
 
-    .client-text p,
-    .client-feedback{
-        font-size:0.75rem;
+    .client-text p {
+        font-size: 0.875rem;
         text-align: center;
+    }
+
+    .client-feedback {
+        font-size: 0.8125rem;
+        text-align: left;
     }
 }

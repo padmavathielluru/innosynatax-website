@@ -8,23 +8,75 @@ const Header: React.FC = () => {
     setIsOpen(!isOpen);
   };
 
+  const closeMenu = () => {
+    setIsOpen(false);
+  };
+
   return (
-    <header className="header px-10 py-4 flex justify-between items-center">
-      <div className="logo">
-        <img src="/Innosyntax logo.png" alt="Innosyntax logo" className="h-[85px] w-[146px]" />
-      </div>
+    <>
+      {isOpen && (
+        <button
+          type="button"
+          className="menu-backdrop fixed inset-0 z-30 bg-black/60 backdrop-blur-[1px] lg:hidden"
+          aria-label="Close menu"
+          onClick={closeMenu}
+        />
+      )}
+      <header className="header relative z-40 box-border w-full max-w-full min-w-0 px-4 sm:px-6 md:px-10 py-3 sm:py-4 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+        <div className="logo min-w-0 shrink">
+          <img
+            src="/Innosyntax logo.png"
+            alt="Innosyntax logo"
+            className="h-11 w-auto max-h-[85px] sm:h-[72px] md:h-[85px] sm:w-[146px] object-contain"
+          />
+        </div>
 
-      <button className="menu-button" onClick={toggleMenu}>
-        &#9776;
-      </button>
+        <button
+          type="button"
+          className="menu-button flex h-11 w-11 shrink-0 items-center justify-center rounded-lg sm:h-12 sm:w-12"
+          onClick={toggleMenu}
+          aria-expanded={isOpen}
+          aria-controls="site-nav"
+          aria-label={isOpen ? "Close menu" : "Open menu"}
+        >
+          {isOpen ? "✕" : "☰"}
+        </button>
 
-      <nav className={`nav flex space-x-8 ${isOpen ? "nav-open" : ""}`}>
-        <a href="#" className="text-white text-sm hover:text-gray-400">Home</a>
-        <a href="#" className="text-white text-sm hover:text-gray-400">About Us</a>
-        <a href="#" className="text-white text-sm hover:text-gray-400">Services</a>
-        <a href="#" className="text-white text-sm hover:text-gray-400">Contact Us</a>
-      </nav>
-    </header>
+        <nav
+          id="site-nav"
+          className={`nav flex flex-wrap items-center gap-x-4 gap-y-1 min-w-0 md:gap-x-6 lg:gap-x-8 ${isOpen ? "nav-open" : ""}`}
+        >
+          <a
+            href="#"
+            className="nav-link text-white text-sm sm:text-base hover:text-gray-400 py-2 px-1"
+            onClick={closeMenu}
+          >
+            Home
+          </a>
+          <a
+            href="#"
+            className="nav-link text-white text-sm sm:text-base hover:text-gray-400 py-2 px-1"
+            onClick={closeMenu}
+          >
+            About Us
+          </a>
+          <a
+            href="#"
+            className="nav-link text-white text-sm sm:text-base hover:text-gray-400 py-2 px-1"
+            onClick={closeMenu}
+          >
+            Services
+          </a>
+          <a
+            href="#"
+            className="nav-link text-white text-sm sm:text-base hover:text-gray-400 py-2 px-1"
+            onClick={closeMenu}
+          >
+            Contact Us
+          </a>
+        </nav>
+      </header>
+    </>
   );
 };
 

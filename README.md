@@ -1,5 +1,15 @@
 # React + TypeScript + Vite
 
+## Build
+
+**Node.js 18+ is required** (Vite 6). If you use [nvm](https://github.com/nvm-sh/nvm):
+
+```bash
+nvm use   # reads .nvmrc
+npm install
+npm run build
+```
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
