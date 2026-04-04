@@ -1,0 +1,29 @@
+@media (max-width:768px) {
+    .clients-description{
+        padding-left:1rem;
+        text-align:center;
+        font-size:0.875rem;
+    }
+
+    .client-card{
+        width:100%;
+        height:auto;
+        padding:1rem;
+    }
+
+    .client-info{
+        margin-left:0;
+        gap:1rem;
+    }
+
+    .client-image{
+        width:4rem;
+        height:4rem;
+    }
+
+    .client-text p,
+    .client-feedback{
+        font-size:0.75rem;
+        text-align: center;
+    }
+}

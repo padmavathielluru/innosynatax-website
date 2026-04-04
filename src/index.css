@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+
+body{
+    background-color: hwb(277 4% 82%) !important;
+}
+
+.hero-section {
+    height: 100vh;
+    background-image: url('/Background 1.jpg'); 
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.about-section {
+    height: 100vh;
+    background-image: url('/Property 1=f2.png');  
+    background-size: cover; 
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+.service-section{
+    height:120vh;
+    background-image: url('/Property 1=F3.png');
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+.testimonial-section {
+    height: 100vh;
+    background-image: url('/Property 1=F3.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color:  hwb(0 0% 100%);
+}
+.clients-section {
+    height: 100vh;
+    background-image: url('/Background 1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color:  hwb(0 0% 100%);
+}
+
+.contactus-section {
+    height:100vh;
+    background-image: url('/Property 1=f2.png');
+    background-size:cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color:  hwb(0 0% 100%);
+}
+
+.footer-section {
+    height:60vh;
+    background-image: url('/Background 1.jpg');
+    background-color:hwb(0 0% 100% / 0.979);
+    background-size:cover; 
+    background-position:center;
+    background-repeat:no-repeat;
+}
