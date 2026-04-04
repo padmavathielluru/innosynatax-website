@@ -4,12 +4,15 @@ const Hero: React.FC = () => {
     return (
         <>
             <div className="hero relative flex flex-1 flex-col justify-center text-white px-4 sm:px-8 md:px-16 lg:px-20 py-10 sm:py-14 md:py-16 w-full max-w-full min-h-0 min-w-0 box-border overflow-x-clip pb-28 sm:pb-24">
-                <div className="max-w-4xl min-w-0">
-                    <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.15] text-white break-words">
-                        Innovation <span className="text-blue-500">IT Solutions</span></h1>
-                    <h2 className="text-white text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.15] break-words mt-1">
-                        for Your Business
-                    </h2>
+                <div className="max-w-4xl min-w-0 shrink-0">
+                    {/* One h1 with block lines avoids h1/h2 margin collapse and tight line-height overlap on narrow viewports */}
+                    <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white break-words leading-snug sm:leading-tight flex flex-col gap-2 sm:gap-3">
+                        <span className="block min-h-0">
+                            Innovation{' '}
+                            <span className="text-blue-500">IT Solutions</span>
+                        </span>
+                        <span className="block min-h-0 text-white">for Your Business</span>
+                    </h1>
                     <p className='mt-4 text-sm sm:text-base text-gray-400 leading-relaxed max-w-2xl'>
                         Unlock the full potential of your business with our advanced technology solutions. Our cutting-edge
                         services are designed to streamline your operations, enhance productivity, and drive innovation.
