@@ -1,0 +1,27 @@
+@media (max-width:768px){
+    .container{
+        flex-direction:column;
+        gap:32px;
+        padding:16px;
+    }
+
+        .contact-text{
+            text-align:center;
+    }
+
+    .heading{
+        font-size: 24px;
+    }
+
+    .description{
+        font-size:14px;
+    }
+
+    .contact-form{
+        padding:20px;
+    }
+
+    .submit-button{
+        width:100%;
+    }
+}
