@@ -12,14 +12,14 @@ import "./index.css";
 const App = () => {
     return (
         <div className="min-w-0 w-full max-w-full overflow-x-clip">
-        <div className="hero-section">
+        <div id="home" className="hero-section">
             <Header />
             <Hero />
         </div>
-        <div className="about-section">
+        <div id="about" className="about-section">
             <AboutUs />
         </div>
-        <div className="service-section">
+        <div id="services" className="service-section">
              <OurService />       
         </div>
         <div className="testimonial-section">
@@ -28,7 +28,7 @@ const App = () => {
         <div className="clients-section">
             <Clients />
          </div>
-         <div className="contactus-section">
+         <div id="contact" className="contactus-section">
             <ContactUs />
          </div>
          <div className="footer-section">

@@ -23,13 +23,13 @@ const Header: React.FC = () => {
         />
       )}
       <header className="header relative z-40 box-border w-full max-w-full min-w-0 px-4 sm:px-6 md:px-10 py-3 sm:py-4 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
-        <div className="logo min-w-0 shrink">
+        <a href="#home" className="logo min-w-0 shrink focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:rounded-md" onClick={closeMenu}>
           <img
             src="/Innosyntax logo.png"
             alt="Innosyntax logo"
             className="h-11 w-auto max-h-[85px] sm:h-[72px] md:h-[85px] sm:w-[146px] object-contain"
           />
-        </div>
+        </a>
 
         <button
           type="button"
@@ -47,28 +47,28 @@ const Header: React.FC = () => {
           className={`nav flex flex-wrap items-center gap-x-4 gap-y-1 min-w-0 md:gap-x-6 lg:gap-x-8 ${isOpen ? "nav-open" : ""}`}
         >
           <a
-            href="#"
+            href="#home"
             className="nav-link text-white text-sm sm:text-base hover:text-gray-400 py-2 px-1"
             onClick={closeMenu}
           >
             Home
           </a>
           <a
-            href="#"
+            href="#about"
             className="nav-link text-white text-sm sm:text-base hover:text-gray-400 py-2 px-1"
             onClick={closeMenu}
           >
             About Us
           </a>
           <a
-            href="#"
+            href="#services"
             className="nav-link text-white text-sm sm:text-base hover:text-gray-400 py-2 px-1"
             onClick={closeMenu}
           >
             Services
           </a>
           <a
-            href="#"
+            href="#contact"
             className="nav-link text-white text-sm sm:text-base hover:text-gray-400 py-2 px-1"
             onClick={closeMenu}
           >
