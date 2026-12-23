@@ -41,7 +41,7 @@ const Footer: React.FC = () => {
                     <h3 className='text-lg sm:text-xl text-white font-bold mt-2 md:mt-5'>Contact Us</h3>
                     <ul className='mt-4 space-y-3 sm:space-y-4 text-gray-400 text-xs sm:text-sm break-words'>
                         <li>
-                            <a href="mailto:info@innosyntaxsolution.com" className="hover:text-white underline-offset-2 hover:underline">info@innosyntaxsolution.com</a>
+                            <a href="mailto:info@innosyntaxsolutions.com" className="hover:text-white underline-offset-2 hover:underline">info@innosyntaxsolutions.com</a>
                         </li>
                         <li>
                             <a href="tel:9110792505" className="hover:text-white">9110792505</a>
