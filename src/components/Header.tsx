@@ -22,12 +22,12 @@ const Header: React.FC = () => {
           onClick={closeMenu}
         />
       )}
-      <header className="header relative z-40 box-border w-full max-w-full min-w-0 px-4 sm:px-6 md:px-10 py-3 sm:py-4 flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+      <header className="header sticky top-0 z-40 box-border w-full px-4 sm:px-6 md:px-10 py-2 flex flex-wrap items-center justify-between gap-x-3 gap-y-2 border-b border-white/10 bg-[#0b0717]/85 backdrop-blur-md">
         <a href="#home" className="logo min-w-0 shrink focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-400 focus-visible:rounded-md" onClick={closeMenu}>
           <img
             src="/Innosyntax logo.png"
             alt="Innosyntax logo"
-            className="h-11 w-auto max-h-[85px] sm:h-[72px] md:h-[85px] sm:w-[146px] object-contain"
+            className="h-12 sm:h-14 w-auto object-contain"
           />
         </a>
 

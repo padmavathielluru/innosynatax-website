@@ -1,9 +1,8 @@
 import React from 'react';
-import "./Footer.css";
 
 const Footer: React.FC = () => {
     return(
-        <footer className="footer text-white px-4 sm:px-6 py-8 sm:py-10 w-full max-w-full box-border overflow-x-hidden">
+        <footer className="w-full box-border border-t border-white/10 bg-[#080510] text-white px-4 sm:px-6 py-10">
             <div className="footer-container max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-10">
 
                 <div className='company-address'>
@@ -56,7 +55,7 @@ const Footer: React.FC = () => {
                 </div>      
             </div>
             <div className='copyright border-t border-gray-500 mt-8 sm:mt-10 pt-5 sm:pt-6 text-center text-gray-400 text-xs sm:text-sm px-2'>
-                      © 2022 Innosyntax Solution. All Rights Reserved  
+                      © {new Date().getFullYear()} Innosyntax Solution. All Rights Reserved  
             </div> 
         </footer>
     )

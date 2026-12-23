@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import "./OurService.css";
+import SectionHeading from "./SectionHeading";
 
 type ServiceItem = {
   title: string;
@@ -48,33 +49,12 @@ const Services: React.FC = () => {
   };
 
   return (
-    <div className="text-white py-8 sm:py-12 md:py-14 flex flex-col items-center w-full max-w-full px-3 sm:px-4 box-border">
-      <div className="our-service text-center w-full max-w-4xl min-h-[46px] mt-0 sm:mt-2">
-        <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold">
-          Our <span className="text-blue-700">Services</span>
-        </h2>
-      </div>
-
-      <div className="text-center w-full max-w-5xl min-h-[88px] mt-3 px-2">
-        <p className="text-lg sm:text-xl md:text-2xl font-semibold leading-snug">
-          Explore our comprehensive range of IT services designed to elevate your business to new heights.
-        </p>
-      </div>
-
-      <div className="text-center mt-4 max-w-3xl mx-auto px-2">
-        <p className="text-xs sm:text-sm text-gray-400 leading-relaxed">
-          We offer a wide range of IT solutions crafted to help your business succeed. Our services include innovative web design to
-          craft visually appealing and user-friendly websites, in-depth market research to provide you with key insights, powerful SEO
-          services to enhance your online visibility, and compelling content marketing to engage and retain your audience.
-        </p>
-      </div>
-
-      <div className="text-center mt-3 max-w-3xl mx-auto px-2">
-        <p className="text-xs sm:text-sm text-gray-400 leading-relaxed">
-          We are committed to delivering excellence and helping you achieve your business objectives with our
-          expertise and dedication. Let us be your partner in success!
-        </p>
-      </div>
+    <div className="flex w-full flex-col items-center">
+      <SectionHeading
+        title="Our"
+        highlight="Services"
+        subtitle="Explore our range of IT services designed to elevate your business to new heights: web design, market research, SEO and content marketing."
+      />
 
       <p className="mt-6 text-center text-xs text-gray-500 max-w-md px-2">
         Tap a card to read more; tap again to return to the overview.
@@ -101,7 +81,7 @@ const Services: React.FC = () => {
             >
               <div className={`service-flip-inner ${isFlipped ? 'is-flipped' : ''}`}>
                 {/* Front */}
-                <div className="service-card-face bg-neutral-900 border border-gray-900 shadow-lg hover:shadow-blue-500 transition-shadow p-5 sm:p-6 md:p-8 text-center flex flex-col">
+                <div className="service-card-face card p-5 sm:p-6 md:p-8 text-center flex flex-col items-center justify-center">
                   <div className="mx-auto w-14 h-14 sm:w-16 sm:h-16 rounded-full border border-gray-700 flex items-center justify-center bg-gray-800 shrink-0">
                     <img src={service.img} alt="" className="w-8 h-8 sm:w-10 sm:h-10" />
                   </div>
@@ -110,7 +90,7 @@ const Services: React.FC = () => {
                 </div>
 
                 {/* Back */}
-                <div className="service-card-face service-card-back bg-neutral-900 border border-gray-700 shadow-lg p-4 sm:p-5 md:p-6 flex flex-col justify-center">
+                <div className="service-card-face service-card-back card p-4 sm:p-5 md:p-6 flex flex-col justify-center">
                   <h3 className="text-base sm:text-lg font-semibold text-blue-400 mb-2 sm:mb-3 text-center sm:text-left">
                     {service.title}
                   </h3>
