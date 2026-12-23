@@ -62,3 +62,19 @@ export default tseslint.config({
   },
 })
 ```
+
+## Contact form email
+
+The form posts to the Vercel function `api/contact.ts`, which sends through [Resend](https://resend.com).
+Set these in Vercel under Project > Settings > Environment Variables, then redeploy:
+
+| Variable | Required | Default |
+| --- | --- | --- |
+| `RESEND_API_KEY` | yes | none. Never commit it or prefix it with `VITE_` |
+| `CONTACT_TO` | no | `info@innosyntaxsolutions.com` |
+| `CONTACT_FROM` | no | `Innosyntax Website <onboarding@resend.dev>` |
+
+Until your domain is verified in Resend, mail can only go to the Resend account's own address.
+`npm run dev` does not serve `/api`; use `vercel dev` to try the form locally.
+
+Run tests with `npm test`.

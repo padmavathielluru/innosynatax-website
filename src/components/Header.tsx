@@ -68,6 +68,13 @@ const Header: React.FC = () => {
             Services
           </a>
           <a
+            href="#products"
+            className="nav-link text-white text-sm sm:text-base hover:text-gray-400 py-2 px-1"
+            onClick={closeMenu}
+          >
+            Products
+          </a>
+          <a
             href="#contact"
             className="nav-link text-white text-sm sm:text-base hover:text-gray-400 py-2 px-1"
             onClick={closeMenu}
