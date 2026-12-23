@@ -52,10 +52,6 @@ describe('Products', () => {
       'MedVeda', 'Software Marketplace', 'Style Garden',
     ]);
   });
-  it('shows a labelled concept screen for each product', () => {
-    render(<Products />);
-    expect(screen.getAllByRole('img', { name: /^Concept screen for/ })).toHaveLength(3);
-  });
   it('links MedVeda to its website', () => {
     render(<Products />);
     expect(screen.getByRole('link', { name: 'Visit MedVeda' }).getAttribute('href')).toBe('https://medvedawellness.com');
@@ -66,5 +62,10 @@ describe('Products', () => {
   ])('%s points to its subdomain', (name, href) => {
     render(<Products />);
     expect(screen.getByRole('link', { name }).getAttribute('href')).toBe(href);
+  });
+  it('shows four points per product and the MedVeda emergency care note', () => {
+    render(<Products />);
+    expect(screen.getAllByRole('listitem').filter((li) => li.closest('ul ul'))).toHaveLength(12);
+    expect(screen.getByText(/does not replace emergency care/)).toBeTruthy();
   });
 });

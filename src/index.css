@@ -1,163 +1,114 @@
 @import "tailwindcss";
 
-html {
-  overflow-x: clip;
-  max-width: 100%;
-  -webkit-text-size-adjust: 100%;
-  scroll-behavior: smooth;
+@layer base {
+  html {
+    overflow-x: clip;
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: clip;
+    background: #0b0717;
+    color: #fff;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Keep anchored headings clear of the sticky header. */
+  section[id] {
+    scroll-margin-top: 5rem;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .section {
+    padding: 4rem 1rem;
+  }
+
+  @media (min-width: 768px) {
+    .section {
+      padding: 6rem 1.5rem;
+    }
+  }
+
+  .section-plain {
+    background: radial-gradient(60rem 30rem at 85% 0%, rgb(76 29 149 / 0.22), transparent 70%), #0b0717;
+  }
+
+  .section-tint {
+    background: radial-gradient(60rem 30rem at 10% 100%, rgb(29 78 216 / 0.18), transparent 70%), #110b22;
+  }
+
+  .card {
+    border: 1px solid rgb(255 255 255 / 0.09);
+    border-radius: 1rem;
+    background: linear-gradient(160deg, #1b1433, #130e24);
+    box-shadow: 0 10px 30px rgb(0 0 0 / 0.25);
+  }
+
+  .card-hover {
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .card-hover:hover {
+    transform: translateY(-4px);
+    border-color: rgb(96 165 250 / 0.55);
+    box-shadow: 0 18px 40px rgb(59 130 246 / 0.18);
+  }
+
+  .btn {
+    display: inline-flex;
+    min-height: 48px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    padding: 0 1.75rem;
+    font-weight: 600;
+    transition: filter 0.2s ease, background-color 0.2s ease;
+  }
+
+  .btn-primary {
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+  }
+
+  .btn-primary:hover {
+    filter: brightness(1.15);
+  }
+
+  .btn-ghost {
+    border: 1px solid rgb(255 255 255 / 0.25);
+  }
+
+  .btn-ghost:hover {
+    background: rgb(255 255 255 / 0.08);
+  }
+
+  .text-gradient {
+    background: linear-gradient(90deg, #60a5fa, #c084fc);
+    background-clip: text;
+    color: transparent;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
+  .card-hover:hover {
+    transform: none;
   }
 }
 
-body {
-  margin: 0;
-  overflow-x: clip;
-  max-width: 100%;
-  background-color: hwb(277 4% 82%) !important;
-}
-
-#root {
-  overflow-x: clip;
-  width: 100%;
-  max-width: 100%;
-}
-
-img,
-video {
-  max-width: 100%;
-}
-
-/* Hero: full viewport on mobile (dynamic viewport), flex column for header + content */
 .hero-section {
   display: flex;
-  flex-direction: column;
-  min-height: 100vh;
-  min-height: 100dvh;
-  width: 100%;
-  max-width: 100%;
-  overflow-x: clip;
-  box-sizing: border-box;
-  background-image: url('/Background 1.jpg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-/* Content sections: natural height on phone/tablet; full viewport from lg up */
-.about-section {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: clip;
-  box-sizing: border-box;
-  min-height: auto;
-  background-image: url('/Property 1=f2.png');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-@media (min-width: 1024px) {
-  .about-section {
-    min-height: 100vh;
-  }
-}
-
-.service-section {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: clip;
-  box-sizing: border-box;
-  min-height: auto;
-  background-image: url('/Property 1=F3.png');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-@media (min-width: 1024px) {
-  .service-section {
-    min-height: 120vh;
-  }
-}
-
-.testimonial-section {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: clip;
-  box-sizing: border-box;
-  min-height: auto;
-  background-image: url('/Property 1=F3.png');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-color: hwb(0 0% 100%);
-}
-
-@media (min-width: 1024px) {
-  .testimonial-section {
-    min-height: 100vh;
-  }
-}
-
-.clients-section {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: clip;
-  box-sizing: border-box;
-  min-height: auto;
-  background-image: url('/Background 1.jpg');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-color: hwb(0 0% 100%);
-}
-
-@media (min-width: 1024px) {
-  .clients-section {
-    min-height: 100vh;
-  }
-}
-
-.contactus-section {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: clip;
-  box-sizing: border-box;
-  min-height: auto;
-  background-image: url('/Property 1=f2.png');
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-color: hwb(0 0% 100%);
-}
-
-@media (min-width: 1024px) {
-  .contactus-section {
-    min-height: 100vh;
-  }
-}
-
-.footer-section {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: clip;
-  box-sizing: border-box;
-  min-height: auto;
-  padding-block: 2rem;
-  background-image: url('/Background 1.jpg');
-  background-color: hwb(0 0% 100% / 0.979);
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-}
-
-@media (min-width: 1024px) {
-  .footer-section {
-    min-height: 60vh;
-    padding-block: 0;
-  }
+  min-height: 85vh;
+  min-height: 85dvh;
+  background:
+    linear-gradient(180deg, transparent 60%, #0b0717),
+    url('/Background 1.jpg') center / cover no-repeat;
 }

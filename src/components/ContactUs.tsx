@@ -1,11 +1,10 @@
 import React, { useState } from 'react';
 import { CONTACT_LIMITS, parseContact, type ContactErrors, type ContactMessage } from '../../shared/contact';
 import { sendContactMessage } from '../services/contactApi';
-import "./ContactUs.css";
 
 const EMPTY_FORM = { name: '', phone: '', email: '', message: '', company: '' };
 const FALLBACK_EMAIL = 'info@innosyntaxsolutions.com';
-const INPUT_CLASS = 'input text-base w-full px-3 py-3 bg-gray-800 text-white rounded-lg border border-transparent focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500';
+const INPUT_CLASS = 'input text-base w-full px-3 py-3 bg-white/5 text-white rounded-xl border border-white/10 focus:border-blue-500 focus:outline-none focus:ring-1 focus:ring-blue-500';
 
 type Status = 'idle' | 'sending' | 'sent' | 'failed';
 
@@ -53,10 +52,10 @@ const ContactUs: React.FC = () => {
         );
 
     return(
-        <div className="container flex flex-col lg:flex-row items-stretch lg:items-center justify-center py-10 sm:py-14 md:py-16 lg:min-h-0 gap-8 md:gap-12 lg:gap-16 xl:gap-24 px-4 sm:px-6 w-full max-w-7xl mx-auto box-border">
+        <div className="mx-auto flex w-full max-w-6xl flex-col lg:flex-row items-center justify-between gap-10 lg:gap-16">
             <div className='contact-text text-white w-full max-w-[374px] lg:max-w-[400px] shrink-0 mx-auto lg:mx-0 text-center lg:text-left'>
                 <h1 className='heading text-2xl sm:text-3xl md:text-4xl font-bold mb-4 md:mb-6 leading-tight'>
-                   <span className="block">Let&apos;s <span className='highlight text-blue-500'>Connect!</span></span>
+                   <span className="block">Let&apos;s <span className='text-gradient'>Connect!</span></span>
                     <span className="block mt-1">We&apos;re Just a Click Away</span>
                 </h1>
                 <p className="description text-sm sm:text-base mt-4 text-gray-400 leading-relaxed">
@@ -66,7 +65,7 @@ const ContactUs: React.FC = () => {
                 we&apos;d love to hear from you!
                 </p>
             </div>
-            <div className='contact-form w-full max-w-[620px] min-h-0 border border-gray-500 rounded-2xl p-5 sm:p-6 md:p-8 bg-gray-900 box-border mx-auto lg:mx-0'>
+            <div className='card w-full max-w-[560px] p-6 sm:p-8 box-border'>
                 <h2 className='form-title text-blue-400 text-lg sm:text-xl font-semibold text-center'>Get in Touch</h2>
                 <p className='form-subtitle mt-2 text-gray-400 text-xs sm:text-sm text-center'>We&apos;re available 24/7</p>
 
@@ -111,7 +110,7 @@ const ContactUs: React.FC = () => {
                     <input type="text" name="company" value={form.company} onChange={handleChange}
                       tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
 
-                    <button type="submit" disabled={status === 'sending'} className='submit-button w-full sm:w-[200px] min-h-[48px] h-12 sm:h-[45px] mx-auto lg:mx-0 px-6 rounded-xl bg-blue-500 hover:bg-blue-600 active:bg-blue-700 disabled:opacity-60 text-white font-semibold flex items-center justify-center touch-manipulation'>
+                    <button type="submit" disabled={status === 'sending'} className='submit-button w-full sm:w-[200px] min-h-[48px] h-12 sm:h-[45px] mx-auto lg:mx-0 px-6 rounded-full btn-primary disabled:opacity-60 text-white font-semibold flex items-center justify-center touch-manipulation'>
                         {status === 'sending' ? 'Sending…' : 'Send'}
                     </button>
 
